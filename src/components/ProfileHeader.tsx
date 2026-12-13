@@ -10,11 +10,11 @@ export default function ProfileHeader({ profile }: { profile: Profile }) {
         width={112}
         height={112}
         priority
-        unoptimized={profile.image.endsWith(".svg")}
-        className="size-24 rounded-full border-2 border-foreground/10 object-cover sm:size-28"
+        unoptimized={profile.image.startsWith("http") || profile.image.endsWith(".svg")}
+        className="size-24 rounded-full object-cover ring-4 ring-white/80 shadow-[0_12px_32px_-12px_rgba(140,80,45,0.45),0_2px_6px_rgba(140,80,45,0.12)] sm:size-28"
       />
-      <h1 className="mt-5 text-xl font-bold sm:text-2xl">{profile.name}</h1>
-      <p className="mt-2 text-sm text-foreground/70 sm:text-base">{profile.bio}</p>
+      <h1 className="mt-6 text-[22px] font-semibold tracking-tight sm:text-2xl">{profile.name}</h1>
+      <p className="mt-2 text-[15px] text-foreground/60">{profile.bio}</p>
     </header>
   );
 }

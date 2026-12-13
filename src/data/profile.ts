@@ -16,13 +16,14 @@ export type LinkItem = {
 export const profile: Profile = {
   name: "마케터H",
   bio: "마케팅에 AI를 더하다",
-  image: "/profile.svg",
+  image: "/profile.jpg",
 };
 
 export const links: LinkItem[] = [
-  { id: "instagram", title: "Instagram", url: "https://www.instagram.com/" },
-  { id: "blog", title: "블로그", url: "https://blog.naver.com/" },
-  { id: "youtube", title: "YouTube", url: "https://www.youtube.com/" },
+  { id: "instagram", title: "🧪 Instagram", url: "https://www.instagram.com/haeming.daily" },
+  { id: "blog", title: "✍️ 블로그", url: "https://blog.naver.com/hyemni_daily" },
+  { id: "youtube", title: "▶️ YouTube", url: "https://www.youtube.com/@haeminglog" },
+  { id: "email", title: "💌 이메일", url: "mailto:lhminn27@gmail.com" },
 ];
 
 export function findLink(id: string): LinkItem | undefined {
